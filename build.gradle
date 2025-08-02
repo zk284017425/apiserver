@@ -34,6 +34,14 @@ dependencies {
 
 	testAnnotationProcessor 'org.projectlombok:lombok'
 	testCompileOnly 'org.projectlombok:lombok'
+
+	implementation 'com.querydsl:querydsl-jpa:5.0.0:jakarta'
+	annotationProcessor "com.querydsl:querydsl-apt:5.0.0:jakarta"
+	annotationProcessor "jakarta.annotation:jakarta.annotation-api"
+	annotationProcessor "jakarta.persistence:jakarta.persistence-api"
+
+	implementation 'com.sksamuel.scrimage:scrimage-core:4.3.2' // 또는 최신 버전
+	implementation 'com.sksamuel.scrimage:scrimage-webp:4.3.2' // WebP 모듈 추가
 }
 
 tasks.named('test') {
